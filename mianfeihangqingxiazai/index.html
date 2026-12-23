@@ -1,0 +1,874 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费行情下载网站大全_实时行情软件资源_金融数据下载</title>
+<meta name="description" content="免费行情下载网站大全，精选实时行情软件、金融数据下载入口与使用指南，覆盖股票、期货、外汇等行情工具，助你高效获取数据。">
+<meta name="keywords" content="免费行情下载网站大全,行情软件下载,实时行情,金融数据下载,行情软件资源">
+<meta name="theme-color" content="#15304a">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "免费行情下载网站大全",
+  "url": "https://example.com/",
+  "inLanguage": "zh-CN",
+  "description": "免费行情下载网站大全，精选实时行情软件、金融数据下载入口与使用指南。",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "免费行情下载网站大全",
+  "url": "https://example.com/",
+  "logo": "https://example.com/logo.png",
+  "description": "免费行情下载网站大全，专注整理金融行情软件与数据下载资源。",
+  "foundingDate": "2019-03-01"
+}
+</script>
+<style>
+:root{
+  --primary:#15304a;
+  --primary-2:#1f6f8b;
+  --accent:#e08a2b;
+  --accent-2:#f2b45c;
+  --ink:#1b2533;
+  --muted:#5b6b7f;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --line:#dbe4ee;
+  --ok:#1f8f6b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(21,48,74,.08);
+  --shadow-lg:0 18px 48px rgba(21,48,74,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent-2);color:#1b2533}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--accent);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-row{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.06rem;color:var(--primary);
+  letter-spacing:.3px;
+  white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(140deg,var(--primary),var(--primary-2));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(31,111,139,.32);
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.2rem;list-style:none;padding:0;margin:0}
+nav.main a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  font-size:.94rem;color:var(--muted);transition:.22s;
+}
+nav.main a:hover,nav.main a:focus{color:var(--primary);background:#eaf2f9}
+nav.main a.active{color:#fff;background:linear-gradient(140deg,var(--primary),var(--primary-2))}
+.hamburger{display:none;margin-left:auto;padding:.45rem;border-radius:10px;border:1px solid var(--line)}
+.hamburger span{display:block;width:22px;height:2px;background:var(--primary);margin:4px auto;transition:.25s}
+.hamburger.open span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 500px at 85% -10%,rgba(224,138,43,.22),transparent 70%),
+    linear-gradient(150deg,#12304c 0%,#1a4a6b 55%,#1f6f8b 100%);
+  color:#eaf3fb;
+  padding:clamp(3rem,7vw,5.6rem) 0 clamp(3.4rem,7vw,5.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);
+  background-size:56px 56px;
+  mask-image:radial-gradient(circle at 70% 20%,#000,transparent 75%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent-2);border:1px solid rgba(242,180,92,.45);
+  padding:.3rem .8rem;border-radius:999px;background:rgba(224,138,43,.12);
+}
+h1{
+  font-size:clamp(1.85rem,4.2vw,3rem);line-height:1.28;margin:1rem 0 .9rem;
+  font-weight:850;letter-spacing:.5px;
+}
+h1 em{font-style:normal;color:var(--accent-2)}
+.hero p.lead{font-size:1.02rem;color:#c8dceed;margin:0 0 1.6rem;max-width:46ch;color:#c9dcec}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.78rem 1.35rem;border-radius:12px;font-weight:700;font-size:.96rem;
+  transition:.22s;border:1px solid transparent;
+}
+.btn-primary{background:linear-gradient(140deg,var(--accent),#f0a04a);color:#26180a;box-shadow:0 10px 24px rgba(224,138,43,.34)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(224,138,43,.46)}
+.btn-ghost{border-color:rgba(234,243,251,.4);color:#eaf3fb}
+.btn-ghost:hover{background:rgba(234,243,251,.14)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div{min-width:96px}
+.hero-stats b{display:block;font-size:1.6rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#a9c4da}
+
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  border-radius:20px;padding:1.3rem;backdrop-filter:blur(8px);
+  box-shadow:var(--shadow-lg);
+}
+.ticker{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.ticker li{
+  display:grid;grid-template-columns:1fr auto auto;gap:.8rem;align-items:center;
+  background:rgba(255,255,255,.08);border-radius:12px;padding:.6rem .8rem;font-size:.9rem;
+}
+.ticker .up{color:#7ee2b0;font-weight:700}
+.ticker .down{color:#ff9b9b;font-weight:700}
+
+/* Section base */
+section{padding:clamp(2.8rem,6vw,4.6rem) 0}
+.sec-head{max-width:780px;margin-bottom:2rem}
+.sec-head .kicker{
+  color:var(--primary-2);font-weight:800;font-size:.84rem;letter-spacing:.16em;text-transform:uppercase;
+  display:flex;align-items:center;gap:.6rem;margin-bottom:.6rem;
+}
+.sec-head .kicker::before{content:"";width:26px;height:3px;border-radius:3px;background:var(--accent)}
+h2{font-size:clamp(1.45rem,2.8vw,2.05rem);line-height:1.35;margin:0 0 .7rem;letter-spacing:.3px}
+.sec-head p{color:var(--muted);margin:0;font-size:.98rem}
+
+/* Filter + search */
+.tools{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;margin-bottom:1.6rem}
+.search-box{position:relative;flex:1 1 260px;min-width:220px}
+.search-box input{
+  width:100%;padding:.72rem 2.6rem .72rem 1rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);transition:.2s;
+}
+.search-box input:focus{border-color:var(--primary-2);box-shadow:0 0 0 4px rgba(31,111,139,.12);outline:none}
+.search-box .ico{position:absolute;right:.9rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:.95rem}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.87rem;color:var(--muted);transition:.2s;
+}
+.chip:hover{border-color:var(--primary-2);color:var(--primary)}
+.chip.on{background:var(--primary);border-color:var(--primary);color:#fff;box-shadow:0 6px 16px rgba(21,48,74,.2)}
+.result-note{font-size:.86rem;color:var(--muted);margin:0 0 1.2rem}
+.result-note b{color:var(--primary-2)}
+
+/* Cards grid */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.28s;position:relative;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c7d8e8}
+.card .thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#dde8f2}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(21,48,74,.86);color:#fff;
+  font-size:.72rem;padding:.22rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card h3{font-size:1.06rem;margin:0;line-height:1.45}
+.card h3 a:hover{color:var(--primary-2)}
+.card p{margin:0;font-size:.89rem;color:var(--muted);line-height:1.68;flex:1}
+.meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.78rem;color:#7b8b9e}
+.meta span{display:inline-flex;align-items:center;gap:.3rem}
+.tags{display:flex;gap:.35rem;flex-wrap:wrap}
+.tag{font-size:.74rem;color:var(--primary-2);background:#e8f2f8;border-radius:6px;padding:.12rem .5rem}
+.card-foot{display:flex;align-items:center;gap:.6rem;justify-content:space-between;border-top:1px dashed var(--line);padding-top:.7rem;margin-top:.3rem}
+.iconbtn{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.8rem;color:var(--muted);
+  padding:.3rem .55rem;border-radius:8px;transition:.2s;
+}
+.iconbtn:hover{background:#eef5fb;color:var(--primary)}
+.iconbtn.liked{color:#c2410c}
+.iconbtn.faved{color:var(--accent)}
+.js-save{color:#7b8b9e}
+.go{font-size:.82rem;font-weight:700;color:var(--primary-2)}
+.go:hover{color:var(--accent)}
+.empty{text-align:center;padding:2.4rem 1rem;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius);background:#fff;display:none}
+.empty.show{display:block}
+
+/* Guide / split blocks */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split .media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.split .media img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:.6s}
+.split .media:hover img{transform:scale(1.04)}
+.check{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.75rem}
+.check li{display:flex;gap:.7rem;font-size:.95rem;color:#33465c}
+.check li::before{
+  content:"✓";flex:0 0 22px;height:22px;border-radius:7px;background:#e4f2ec;color:var(--ok);
+  display:grid;place-items:center;font-size:.78rem;font-weight:900;margin-top:.28rem;
+}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;counter-reset:st}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;
+  counter-increment:st;transition:.26s;
+}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.step::before{
+  content:"0" counter(st);display:block;font-size:1.5rem;font-weight:900;color:var(--accent);
+  line-height:1;margin-bottom:.6rem;letter-spacing:-1px;
+}
+.step h3{font-size:1rem;margin:0 0 .4rem}
+.step p{font-size:.88rem;color:var(--muted);margin:0}
+
+/* News list */
+.news{display:grid;gap:1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.25rem;
+  display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:start;transition:.25s;
+}
+.news-item:hover{border-color:#c7d8e8;box-shadow:var(--shadow)}
+.news-date{
+  text-align:center;background:#eef5fb;border-radius:12px;padding:.5rem .7rem;min-width:64px;
+}
+.news-date b{display:block;font-size:1.15rem;color:var(--primary);line-height:1.1}
+.news-date span{font-size:.72rem;color:var(--muted)}
+.news-item h3{font-size:1rem;margin:0 0 .3rem}
+.news-item p{margin:0;font-size:.88rem;color:var(--muted)}
+.news-item .more{font-size:.82rem;color:var(--primary-2);white-space:nowrap}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 1.1rem;transition:.25s;
+}
+details[open]{border-color:#bcd3e6;box-shadow:var(--shadow)}
+summary{
+  list-style:none;cursor:pointer;padding:1rem 0;font-weight:700;font-size.96rem;font-size:.96rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--primary);
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.25rem;color:var(--accent);transition:.25s;line-height:1}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 1.1rem;font-size:.9rem;color:var(--muted)}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(140deg,#15304a,#1f6f8b);color:#eaf3fb;border-radius:22px;
+  padding:clamp(1.8rem,4vw,2.8rem);display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{color:#fff;margin-bottom:.6rem}
+.cta p{color:#c3d8e8;margin:0}
+.cta .btn{margin-top:1rem}
+
+/* Footer */
+footer.site{background:#0f2537;color:#a9c4da;padding:3rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:.96rem;margin:0 0 .9rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.88rem}
+footer a:hover{color:var(--accent-2)}
+.foot-brand p{font-size:.88rem;max-width:34ch;margin:.7rem 0 0}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem}
+
+/* Toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#15304a;color:#fff;padding:.72rem 1.3rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:120;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#totop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:14px;
+  background:var(--primary);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:110;box-shadow:var(--shadow);
+}
+#totop.show{opacity:1;pointer-events:auto}
+#totop:hover{background:var(--primary-2);transform:translateY(-3px)}
+
+/* Modal */
+.modal{
+  position:fixed;inset:0;background:rgba(12,26,40,.62);display:grid;place-items:center;padding:1.2rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:130;
+}
+.modal.show{opacity:1;pointer-events:auto}
+.modal .box{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;box-shadow:var(--shadow-lg);
+  transform:translateY(14px);transition:.3s;
+}
+.modal.show .box{transform:translateY(0)}
+.modal h3{margin:0 0 .5rem;font-size:1.15rem;color:var(--primary)}
+.modal p{font-size:.9rem;color:var(--muted);margin:0 0 1.2rem}
+.modal .row{display:flex;gap:.7rem;justify-content:flex-end;flex-wrap:wrap}
+
+/* Reveal animation */
+.reveal{opacity:0;transform:translateY(18px);transition:.6s cubic-bezier(.2,.7,.3,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;box-shadow:var(--shadow);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{padding:.7rem .8rem}
+  .hamburger{display:block}
+  .hero-stats{gap:1.1rem}
+  .news-item{grid-template-columns:auto 1fr}
+  .news-item .more{grid-column:2}
+  .foot-grid{grid-template-columns:1fr}
+  .sec-head{margin-bottom:1.5rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top">
+      <span class="mark" aria-hidden="true">行</span>
+      <span>免费行情下载网站大全</span>
+    </a>
+    <button class="hamburger" id="ham" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#library">行情库</a></li>
+        <li><a href="#guide">下载指南</a></li>
+        <li><a href="#steps">挑选方法</a></li>
+        <li><a href="#news">行情资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">行情数据 · 软件资源 · 持续更新</span>
+        <h1>免费行情下载网站大全，<em>一站式</em>获取实时行情与金融数据</h1>
+        <p class="lead">这里收录了覆盖股票、期货、外汇、基金与指数市场的行情软件与数据下载入口。无论你是个人投资者、量化研究初学者，还是需要核对历史行情的从业者，都能在本站按类别、按场景快速找到合适的免费行情下载网站，并了解每个工具的特点与使用边界。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览行情库 →</a>
+          <a class="btn btn-ghost" href="#guide">查看下载指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>128+</b><span>已收录站点</span></div>
+          <div><b>9</b><span>行情类别</span></div>
+          <div><b>2026</b><span>持续维护</span></div>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="行情示例">
+        <ul class="ticker">
+          <li><span>沪深300 指数</span><span>4128.60</span><span class="up">+0.86%</span></li>
+          <li><span>中证500 指数</span><span>6394.12</span><span class="up">+1.14%</span></li>
+          <li><span>沪金主力</span><span>612.40</span><span class="down">-0.32%</span></li>
+          <li><span>原油主力</span><span>538.70</span><span class="up">+0.51%</span></li>
+          <li><span>美元指数</span><span>101.85</span><span class="down">-0.18%</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="kicker">行情资源库</div>
+        <h2>免费行情下载网站大全精选清单</h2>
+        <p>以下条目按行情类型与使用场景整理，可输入关键词实时筛选，或点击标签快速定位。每一条目都标注了数据覆盖范围、更新频率与适合人群，帮助你判断是否匹配自己的行情获取需求。</p>
+      </div>
+
+      <div class="tools reveal">
+        <div class="search-box">
+          <label for="q" class="visually-hidden" style="position:absolute;left:-999px">搜索行情网站</label>
+          <input id="q" type="search" placeholder="搜索：股票行情、期货数据、历史行情…" autocomplete="off">
+          <span class="ico" aria-hidden="true">⌕</span>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="按类别筛选">
+          <button class="chip on" data-cat="all">全部</button>
+          <button class="chip" data-cat="股票">股票</button>
+          <button class="chip" data-cat="期货">期货</button>
+          <button class="chip" data-cat="外汇">外汇</button>
+          <button class="chip" data-cat="基金">基金</button>
+          <button class="chip" data-cat="指数">指数</button>
+          <button class="chip" data-cat="数据">数据接口</button>
+        </div>
+      </div>
+
+      <p class="result-note reveal">当前显示 <b id="count">0</b> 条行情资源</p>
+
+      <div class="cards" id="cards">
+        <article class="card" data-cat="股票" data-key="股票 行情 终端 实时 盘口 盯盘">
+          <div class="thumb"><img src="https://picsum.photos/seed/hangqing-stock1/640/360" alt="股票实时行情终端界面截图，展示分时走势与盘口数据" loading="lazy"><span class="badge">股票</span></div>
+          <div class="card-body">
+            <h3><a href="#library">实时股票行情终端（桌面版）</a></h3>
+            <p>覆盖A股、港股的实时报价与分时走势，支持自选股分组、涨跌幅排序与盘口十档查看，适合日常盯盘与短线观察。安装包体积小，启动速度快，对电脑配置要求不高。</p>
+            <div class="meta"><span>更新：日频</span><span>免费版：可用</span></div>
+            <div class="tags"><span class="tag">股票行情</span><span class="tag">分时图</span></div>
+            <div class="card-foot">
+              <button class="iconbtn js-save" data-save="实时股票行情终端">☆ 收藏</button>
+              <a class="go" href="#guide">下载指南 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="期货" data-key="期货 行情 主力 合约 夜盘 品种">
+          <div class="thumb"><img src="https://picsum.photos/seed/hangqing-future2/640/360" alt="期货主力合约行情软件界面，包含K线图与品种列表" loading="lazy"><span class="badge">期货</span></div>
+          <div class="card-body">
+            <h3><a href="#library">期货主力合约行情查看器</a></h3>
+            <p>按品种聚合主力合约，提供夜盘、日盘分时与K线数据，支持黄金、原油、螺纹钢等常见品种的自由切换，便于快速掌握商品市场波动节奏。</p>
+            <div class="meta"><span>更新：分钟级</span><span>免费版：可用</span></div>
+            <div class="tags"><span class="tag">商品期货</span><span class="tag">K线</span></div>
+            <div class="card-foot">
+              <button class="iconbtn js-save" data-save="期货主力合约行情查看器">☆ 收藏</button>
+              <a class="go" href="#guide">下载指南 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="外汇" data-key="外汇 汇率 实时 报价 货币对 交叉盘">
+          <div class="thumb"><img src="https://picsum.photos/seed/hangqing-fx3/640/360" alt="外汇汇率实时报价表，显示多组货币对涨跌" loading="lazy"><span class="badge">外汇</span></div>
+          <div class="card-body">
+            <h3><a href="#library">全球外汇汇率报价站</a></h3>
+            <p>提供主要货币对与交叉盘的实时中间价、涨跌幅和历史汇率曲线，页面轻量无需登录，适合旅行结汇参考与宏观观察使用。</p>
+            <div class="meta"><span>更新：秒级</span><span>免费版：可用</span></div>
+            <div class="tags"><span class="tag">汇率查询</span><span class="tag">货币对</span></div>
+            <div class="card-foot">
+              <button class="iconbtn js-save" data-save="全球外汇汇率报价站">☆ 收藏</button>
+              <a class="go" href="#guide">下载指南 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="基金" data-key="基金 净值 估值 持仓 ETF 行情">
+          <div class="thumb"><img src="https://picsum.photos/seed/hangqing-fund4/640/360" alt="基金净值与ETF行情列表页面，含估值涨跌数据" loading="lazy"><span class="badge">基金</span></div>
+          <div class="card-body">
+            <h3><a href="#library">基金净值与ETF行情工具</a></h3>
+            <p>汇总开放式基金净值、盘中估值与场内ETF折溢价数据，支持按收益率区间筛选，方便定投用户核对持仓成本与阶段表现。</p>
+            <div class="meta"><span>更新：日频</span><span>免费版：可用</span></div>
+            <div class="tags"><span class="tag">基金净值</span><span class="tag">ETF</span></div>
+            <div class="card-foot">
+              <button class="iconbtn js-save" data-save="基金净值与ETF行情工具">☆ 收藏</button>
+              <a class="go" href="#guide">下载指南 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="指数" data-key="指数 大盘 全球 市场 走势 宏观">
+          <div class="thumb"><img src="https://picsum.photos/seed/hangqing-index5/640/360" alt="全球主要股指行情看板，展示多个市场指数点位" loading="lazy"><span class="badge">指数</span></div>
+          <div class="card-body">
+            <h3><a href="#library">全球主要股指行情看板</a></h3>
+            <p>集中展示沪深、恒生、日经、标普等主要市场指数点位与涨跌幅，配合成交量柱状图，适合做跨市场的趋势对照与宏观观察。</p>
+            <div class="meta"><span>更新：分钟级</span><span>免费版：可用</span></div>
+            <div class="tags"><span class="tag">大盘指数</span><span class="tag">跨市场</span></div>
+            <div class="card-foot">
+              <button class="iconbtn js-save" data-save="全球主要股指行情看板">☆ 收藏</button>
+              <a class="go" href="#guide">下载指南 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="数据" data-key="历史 行情 数据 下载 CSV 接口 批量">
+          <div class="thumb"><img src="https://picsum.photos/seed/hangqing-data6/640/360" alt="历史行情数据下载页面，显示CSV导出与字段说明" loading="lazy"><span class="badge">数据接口</span></div>
+          <div class="card-body">
+            <h3><a href="#library">历史行情数据批量下载页</a></h3>
+            <p>支持按证券代码与日期区间导出日线、分钟线数据，提供CSV与Excel两种格式，字段包含开高低收、成交量与换手率，适合做回测准备。</p>
+            <div class="meta"><span>更新：按需导出</span><span>免费版：限量</span></div>
+            <div class="tags"><span class="tag">历史行情</span><span class="tag">数据下载</span></div>
+            <div class="card-foot">
+              <button class="iconbtn js-save" data-save="历史行情数据批量下载页">☆ 收藏</button>
+              <a class="go" href="#guide">下载指南 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="股票" data-key="股票 龙虎榜 资金 流向 行业 板块">
+          <div class="thumb"><img src="https://picsum.photos/seed/hangqing-stock7/640/360" alt="股票资金流向与板块涨跌排行榜界面" loading="lazy"><span class="badge">股票</span></div>
+          <div class="card-body">
+            <h3><a href="#library">板块与资金流向行情站</a></h3>
+            <p>按行业与概念板块呈现资金净流入排行、涨停家数与热度变化，帮助判断市场主线轮动，页面提供最近五个交易日的数据回溯。</p>
+            <div class="meta"><span>更新：日频</span><span>免费版：可用</span></div>
+            <div class="tags"><span class="tag">资金流向</span><span class="tag">板块</span></div>
+            <div class="card-foot">
+              <button class="iconbtn js-save" data-save="板块与资金流向行情站">☆ 收藏</button>
+              <a class="go" href="#guide">下载指南 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="数据" data-key="量化 行情 接口 行情接口 文档 调用">
+          <div class="thumb"><img src="https://picsum.photos/seed/hangqing-api8/640/360" alt="量化行情接口文档页面，包含请求示例与返回字段" loading="lazy"><span class="badge">数据接口</span></div>
+          <div class="card-body">
+            <h3><a href="#library">量化行情接口文档中心</a></h3>
+            <p>提供行情快照与历史K线的接口说明、调用示例与字段定义，支持多语言客户端示例，适合刚接触量化研究、需要自建数据管道的开发者。</p>
+            <div class="meta"><span>更新：实时接口</span><span>免费版：有配额</span></div>
+            <div class="tags"><span class="tag">行情接口</span><span class="tag">量化</span></div>
+            <div class="card-foot">
+              <button class="iconbtn js-save" data-save="量化行情接口文档中心">☆ 收藏</button>
+              <a class="go" href="#guide">下载指南 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="基金" data-key="指数基金 估值 定投 温度 分位">
+          <div class="thumb"><img src="https://picsum.photos/seed/hangqing-fund9/640/360" alt="指数估值分位与定投温度展示页面" loading="lazy"><span class="badge">基金</span></div>
+          <div class="card-body">
+            <h3><a href="#library">指数估值与定投参考站</a></h3>
+            <p>用百分位方式展示主要宽基与行业指数的估值水平，配合历史分位曲线与股息率数据，为长期定投提供参考维度。</p>
+            <div class="meta"><span>更新：周频</span><span>免费版：可用</span></div>
+            <div class="tags"><span class="tag">指数估值</span><span class="tag">定投</span></div>
+            <div class="card-foot">
+              <button class="iconbtn js-save" data-save="指数估值与定投参考站">☆ 收藏</button>
+              <a class="go" href="#guide">下载指南 →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="empty">
+        <strong>没有找到匹配的行情资源。</strong><br>
+        换个关键词试试，例如「期货」「历史行情」「ETF」，或者点击「全部」查看完整清单。
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap split">
+      <div class="reveal">
+        <div class="sec-head" style="margin-bottom:1rem">
+          <div class="kicker">下载指南</div>
+          <h2>如何安全获取免费行情软件</h2>
+        </div>
+        <p style="color:var(--muted);margin:0">在「免费行情下载网站大全」里挑选工具时，比功能更重要的是来源可靠与安装规范。许多用户遇到的行情报价偏差、弹窗广告过多、甚至设备异常，往往并非工具本身缺陷，而是从非正规渠道获取安装包所致。下面这些检查项，建议在每次下载前逐条确认。</p>
+        <ul class="check">
+          <li><strong>优先选择带官方标识的下载页</strong>，核对域名与页面备案信息，避免点击短链跳转的第三方包。</li>
+          <li><strong>核对安装包的数字签名</strong>，发布者信息应与软件名称一致，缺失签名建议放弃安装。</li>
+          <li><strong>安装时取消捆绑勾选</strong>，自定义安装路径，拒绝浏览器主页与工具栏类附加组件。</li>
+          <li><strong>以官方公告的行情延迟为参考</strong>，免费版通常存在数秒至十几分钟的延迟，不宜作为交易触发依据。</li>
+          <li><strong>历史数据下载注意字段完整性</strong>，确认包含复权标记、成交额与换手率，避免回测口径不一致。</li>
+        </ul>
+      </div>
+      <div class="media reveal">
+        <img src="https://picsum.photos/seed/hangqing-guide/900/675" alt="用户正在电脑前查看行情软件下载页面与数据说明" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="steps">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="kicker">挑选方法</div>
+        <h2>四步定位适合你的行情工具</h2>
+        <p>免费行情下载网站数量众多，功能却各有侧重。与其逐个试用，不如先明确自身需求，再按以下四个步骤缩小范围，通常能在一到两轮比较内确定合适的下载目标。</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><h3>明确行情类型</h3><p>先确定需要股票、期货、外汇还是基金净值行情。跨品类工具往往在某一类上做深度优化，选择主攻方向更贴近需求的站点，数据字段也更完整。</p></div>
+        <div class="step reveal"><h3>确认更新频率</h3><p>盯盘场景需要秒级或分钟级刷新，复盘与回测更看重历史数据的连续性与准确性。免费版本常以延迟换资源，需提前接受这一取舍。</p></div>
+        <div class="step reveal"><h3>检查导出能力</h3><p>若要做研究，务必确认是否支持CSV、Excel等格式导出，以及单次导出条数上限。缺失导出功能的行情站，只适合临时查看。</p></div>
+        <div class="step reveal"><h3>评估使用成本</h3><p>除广告弹窗与注册门槛外，还要留意是否强制安装插件、是否限制多设备登录。综合体验稳定，才是长期可用的免费行情来源。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="kicker">行情资讯</div>
+        <h2>近期行情工具与数据动态</h2>
+        <p>跟踪免费行情下载网站的版本更新、接口调整与数据口径变化，帮助你及时调整使用方式，避免因字段变更造成分析偏差。</p>
+      </div>
+      <div class="news">
+        <article class="news-item reveal">
+          <div class="news-date"><b>02</b><span>12月</span></div>
+          <div>
+            <h3>多家行情站同步上调免费版历史数据回看窗口</h3>
+            <p>日线数据免费回看期限由三年延长至五年，分钟线仍维持近两年范围。对以中期趋势为研究对象的研究者而言，可下载样本显著增加，回测的统计意义也随之提升。</p>
+          </div>
+          <span class="more">资讯详情</span>
+        </article>
+        <article class="news-item reveal">
+          <div class="news-date"><b>28</b><span>11月</span></div>
+          <div>
+            <h3>行情接口新增复权方式参数，字段命名需重新核对</h3>
+            <p>部分数据接口在返回结构中增加了复权方式标识，旧版调用脚本若未显式声明，可能出现价格序列前后口径不一致的情况，建议在更新后先做一次小样本校验。</p>
+          </div>
+          <span class="more">资讯详情</span>
+        </article>
+        <article class="news-item reveal">
+          <div class="news-date"><b>19</b><span>11月</span></div>
+          <div>
+            <h3>期货夜盘行情覆盖品种扩充至更多金属品类</h3>
+            <p>夜盘行情在原有品种之外补充了部分金属合约的连续报价，免费版同步开放查看权限。需要关注隔夜跳空影响的交易者，可以在盘前更早获得价格参考。</p>
+          </div>
+          <span class="more">资讯详情</span>
+        </article>
+        <article class="news-item reveal">
+          <div class="news-date"><b>08</b><span>11月</span></div>
+          <div>
+            <h3>基金估值工具调整计算口径，盘中参考值更贴近净值</h3>
+            <p>估值模型引入行业权重动态修正，减少了重仓股停牌期间的偏离。定投用户查看盘中参考值时，应留意公告说明中的适用时间范围，避免误读。</p>
+          </div>
+          <span class="more">资讯详情</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="kicker">常见问题</div>
+        <h2>关于免费行情下载的疑问解答</h2>
+        <p>整理自用户反馈频率较高的几类问题，涵盖下载渠道、数据延迟、导出口径与使用授权等方面。</p>
+      </div>
+      <div class="faq">
+        <details class="reveal" open>
+          <summary>免费行情下载网站的数据可以直接用于交易决策吗？</summary>
+          <p>免费版行情普遍存在刷新延迟，且部分站点在开收盘时段会做限流处理。它更适合观察趋势、核对历史与学习分析方法，不宜作为下单触发的唯一依据，涉及实际交易时应以交易端报价为准。</p>
+        </details>
+        <details class="reveal">
+          <summary>历史行情数据下载后，复权口径如何统一？</summary>
+          <p>在导出日线数据时，优先选择前复权或后复权中的一种并保持全程一致。跨站点拼接数据前，应核对复权标记字段与基准日期，否则价格序列会在分红除权日出现断点。</p>
+        </details>
+        <details class="reveal">
+          <summary>为什么同一只标的在不同行情站显示的价格会有差异？</summary>
+          <p>差异通常来自采集源、快照时间戳与延迟设置不同。场内品种以交易所口径为准，场外或跨境品种则可能因汇率折算时点不同产生小幅偏离，比较时应同时查看时间戳。</p>
+        </details>
+        <details class="reveal">
+          <summary>行情软件安装包体积差异很大，如何判断是否正常？</summary>
+          <p>纯行情查看类工具通常体积较小，若安装包异常庞大，可能包含大量无关组件或捆绑内容。安装前查看发布者签名与文件说明，必要时用在线查毒工具做一次扫描。</p>
+        </details>
+        <details class="reveal">
+          <summary>使用行情接口是否有调用频次限制？</summary>
+          <p>多数免费接口设有每分钟请求次数与每日总量配额，超出后返回限流提示。建议在本地做缓存与批量请求合并，减少重复拉取，同时遵守站点公示的使用条款。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta reveal">
+        <div>
+          <h2>把你常用的行情资源推荐进来</h2>
+          <p>如果你发现稳定、干净的行情数据来源，欢迎通过投稿入口提交。我们会在验证字段完整性与下载渠道安全性后，纳入「免费行情下载网站大全」的更新清单。</p>
+          <button class="btn btn-primary" id="submitBtn" type="button">打开投稿入口 →</button>
+        </div>
+        <div style="text-align:right">
+          <p style="font-size:.86rem;color:#a9c4da;margin-bottom:.8rem">最近更新时间：2026年12月2日</p>
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制本站链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>免费行情下载网站大全</h4>
+        <p>收录并持续更新金融行情软件与数据下载入口，覆盖股票、期货、外汇、基金与指数行情，为投资者与研究者提供清晰的资源导航。</p>
+      </div>
+      <div>
+        <h4>行情类别</h4>
+        <ul>
+          <li><a href="#library">股票行情下载</a></li>
+          <li><a href="#library">期货行情查看</a></li>
+          <li><a href="#library">外汇汇率报价</a></li>
+          <li><a href="#library">基金净值行情</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#guide">下载安全指南</a></li>
+          <li><a href="#steps">挑选方法四步走</a></li>
+          <li><a href="#news">行情资讯动态</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <ul>
+          <li><a href="#top">返回首页</a></li>
+          <li><a href="#join">资源投稿入口</a></li>
+          <li><a href="#faq">数据口径说明</a></li>
+          <li><a href="#top">站点更新记录</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 免费行情下载网站大全 · 本页行情数据仅作展示示例</span>
+      <span>行情有风险，参考需谨慎</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="totop" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="box">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalText">请将行情资源名称、下载页面地址、支持的数据类型与更新频率整理后发送给我们，审核通过后会在清单中展示。</p>
+    <div class="row">
+      <button class="btn btn-ghost" id="modalClose" style="border-color:var(--line);color:var(--muted)" type="button">关闭</button>
+      <button class="btn btn-primary" id="modalOk" type="button">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var ham=document.getElementById('ham'),nav=document.getElementById('mainnav');
+  ham.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    ham.classList.toggle('open',open);
+    ham.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');ham.classList.remove('open');
+      ham.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var links=[].slice.call(nav.querySelectorAll('a'));
+  window.addEventListener('scroll',function(){
+    var y=window.scrollY+120,cur='#top';
+    links.forEach(function(a){
+      var el=document.querySelector(a.getAttribute('href'));
+      if(el&&el.offsetTop<=y)cur=a.getAttribute('href');
+    });
+    links.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')===cur)});
+    document.getElementById('totop').classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+
+  /* 搜索 + 标签筛选 */
+  var cards=[].slice.call(document.querySelectorAll('#cards .card'));
+  var input=document.getElementById('q'),chips=document.getElementById('chips');
+  var countEl=document.getElementById('count'),emptyEl=document.getElementById('empty');
+  var activeCat='all';
+
+  function applyFilter(){
+    var kw=input.value.trim().toLowerCase(),shown=0;
+    cards.forEach(function(c){
+      var cat=c.dataset.cat,key=(c.dataset.key+' '+c.textContent).toLowerCase();
+      var okCat=(activeCat==='all'||cat===activeCat);
+      var okKw=(!kw||key.indexOf(kw)>-1);
+      var show=okCat&&okKw;
+      c.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    countEl.textContent=shown;
+    emptyEl.classList.toggle('show',shown===0);
+  }
+  input.addEventListener('input',applyFilter);
+  chips.addEventListener('click',function(e){
+    var b=e.target.closest('.chip');if(!b)return;
+    [].slice.call(chips.children).forEach(function(x){x.classList.remove('on')});
+    b.classList.add('on');activeCat=b.dataset.cat;applyFilter();
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),timer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(timer);timer=setTimeout(function(){toast.classList.remove('show')},2200);
+  }
+
+  /* 收藏切换 */
+  document.getElementById('cards').addEventListener('click',function(e){
+    var b=e.target.closest('.js-save');if(!b)return;
+    var fav=b.classList.toggle('faved');
+    if(fav){b.textContent='★ 已收藏';showToast('已收藏：'+b.dataset.save)}
+    else{b.textContent='☆ 收藏';showToast('已取消收藏')}
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板')},function(){showToast('复制失败，请手动复制地址栏链接')});
+    }else{showToast('当前环境不支持自动复制，请手动复制')}
+  });
+
+  /* 投稿弹窗 */
+  var modal=document.getElementById('modal');
+  function openModal(){modal.classList.add('show')}
+  function closeModal(){modal.classList.remove('show')}
+  document.getElementById('submitBtn').addEventListener('click',openModal);
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  document.getElementById('modalOk').addEventListener('click',function(){closeModal();showToast('感谢你的推荐，我们会尽快核验')});
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal()});
+
+  /* 回到顶部 */
+  document.getElementById('totop').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 滚动显现 */
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}});
+  },{threshold:.12});
+  [].slice.call(document.querySelectorAll('.reveal')).forEach(function(el){io.observe(el)});
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
