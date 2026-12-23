@@ -1,0 +1,923 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄页882b_本地商家目录查询_企业信息收录平台</title>
+<meta name="description" content="黄页882b是企业与本地商家目录收录平台，提供黄页882b公司信息查询、商户黄页分类检索与品牌联系方式展示服务。">
+<meta name="keywords" content="黄页882b,黄页882b目录,本地商家黄页,企业信息查询,黄页882b收录">
+<link rel="canonical" href="https://www.huangye882b.example/">
+<meta property="og:title" content="黄页882b_本地商家目录查询_企业信息收录平台">
+<meta property="og:description" content="黄页882b是企业与本地商家目录收录平台，提供黄页882b公司信息查询、商户黄页分类检索与品牌联系方式展示服务。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#155e75;
+  --brand-dark:#0e4a5c;
+  --brand-light:#22a7c7;
+  --accent:#f08a24;
+  --accent-soft:#fde8d1;
+  --ink:#132a33;
+  --muted:#55707c;
+  --line:#dbe6ea;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(18,58,72,.10);
+  --maxw:1140px;
+  --serif:"Songti SC","Noto Serif SC",Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;font-family:"PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);line-height:1.75;-webkit-font-smoothing:antialiased;font-size:1rem}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+::selection{background:var(--brand-light);color:#fff}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h1{font-family:var(--serif);font-size:clamp(1.9rem,4.4vw,3rem);letter-spacing:.5px}
+h2{font-family:var(--serif);font-size:clamp(1.45rem,2.6vw,2rem)}
+h3{font-size:1.12rem}
+p{margin:0 0 1em}
+
+/* ---------- Header ---------- */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.header-inner{max-width:var(--maxw);margin:0 auto;padding:.7rem 1.1rem;display:flex;align-items:center;gap:1rem}
+.logo{display:flex;align-items:center;gap:.55rem;font-family:var(--serif);font-weight:700;font-size:1.22rem;color:var(--brand-dark);white-space:nowrap}
+.logo-mark{width:34px;height:34px;flex:0 0 34px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--brand-light));color:#fff;display:grid;place-items:center;font-family:system-ui,sans-serif;font-size:.85rem;font-weight:700;letter-spacing:.5px}
+.main-nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.main-nav a{padding:.45rem .72rem;border-radius:9px;color:var(--ink);font-size:.95rem;transition:.2s}
+.main-nav a:hover{background:#e6f2f6;color:var(--brand-dark)}
+.main-nav a.is-active{background:var(--brand);color:#fff}
+.nav-toggle{display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);background:#fff;border-radius:10px;color:var(--brand-dark);font-size:1.3rem;cursor:pointer}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;background:linear-gradient(150deg,#0e4a5c 0%,#155e75 48%,#1d7f99 100%);color:#fff;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 12%,rgba(240,138,36,.30),transparent 46%),radial-gradient(circle at 12% 88%,rgba(34,167,199,.34),transparent 50%)}
+.hero-inner{position:relative;z-index:2;max-width:var(--maxw);margin:0 auto;padding:4.2rem 1.1rem 3.6rem;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.eyebrow{display:inline-block;padding:.28rem .8rem;border-radius:999px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);font-size:.8rem;letter-spacing:1.4px;margin-bottom:1rem}
+.hero h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.18)}
+.hero h1 em{font-style:normal;color:#ffc679}
+.hero p.lead{font-size:1.05rem;color:rgba(255,255,255,.92);max-width:38em}
+.search-box{margin-top:1.6rem;display:flex;gap:.6rem;flex-wrap:wrap}
+.search-box input{flex:1 1 220px;min-width:0;padding:.85rem 1rem;border:none;border-radius:11px;font-size:1rem;color:var(--ink);background:#fff;box-shadow:0 6px 16px rgba(0,0,0,.15)}
+.search-box input::placeholder{color:#8aa2ac}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;padding:.85rem 1.5rem;border-radius:11px;border:1px solid transparent;font-size:.98rem;cursor:pointer;font-family:inherit;font-weight:600;transition:transform .18s,background .2s,box-shadow .2s}
+.btn:active{transform:translateY(1px)}
+.btn-accent{background:var(--accent);color:#2a1500;box-shadow:0 8px 20px rgba(240,138,36,.35)}
+.btn-accent:hover{background:#ffa040;color:#2a1500}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);color:#fff}
+.search-hint{font-size:.85rem;color:rgba(255,255,255,.8);margin-top:.7rem;min-height:1.4em}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:0 20px 44px rgba(0,0,0,.28);border:4px solid rgba(255,255,255,.18)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.24)}
+.hero-stats b{display:block;font-family:var(--serif);font-size:1.5rem;color:#ffc679}
+.hero-stats span{font-size:.86rem;color:rgba(255,255,255,.82)}
+
+/* ---------- Sections ---------- */
+section{padding:3.4rem 0}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 1.1rem}
+.sec-head{max-width:46em;margin-bottom:1.9rem}
+.sec-head .kicker{display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--accent);font-weight:700;margin-bottom:.4rem}
+.sec-head p{color:var(--muted)}
+.alt{background:#fff}
+.grid{display:grid;gap:1.3rem}
+.cols-3{grid-template-columns:repeat(3,1fr)}
+.cols-4{grid-template-columns:repeat(4,1fr)}
+.cols-2{grid-template-columns:repeat(2,1fr)}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;position:relative;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfd8e1}
+.card .ico{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,#e4f4f9,#d3eef7);color:var(--brand);font-size:1.3rem;margin-bottom:.9rem}
+.card h3{margin-bottom:.45rem}
+.card p{color:var(--muted);font-size:.95rem;margin-bottom:.6rem}
+.tag{display:inline-block;font-size:.75rem;padding:.16rem .6rem;border-radius:999px;background:#eef6f9;color:var(--brand);border:1px solid #d5e8ef;margin:0 .3rem .3rem 0}
+.card .meta{margin-top:auto;padding-top:.8rem;font-size:.82rem;color:#7d95a1;border-top:1px dashed var(--line)}
+
+/* ---------- Filter chips ---------- */
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem}
+.chip{padding:.48rem 1.05rem;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:.9rem;cursor:pointer;font-family:inherit;transition:.2s}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip.is-on{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip.is-on:hover{color:#fff}
+.empty-tip{display:none;padding:1.6rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.empty-tip.show{display:block}
+.is-hidden{display:none !important}
+
+/* ---------- List rows ---------- */
+.listing{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.listing-row{display:flex;gap:1rem;padding:1.15rem 1.3rem;border-bottom:1px solid var(--line);align-items:flex-start;transition:background .2s}
+.listing-row:last-child{border-bottom:none}
+.listing-row:hover{background:#f6fbfd}
+.listing-row .badge{flex:0 0 auto;width:52px;height:52px;border-radius:12px;background:#eaf5f9;color:var(--brand-dark);display:grid;place-items:center;font-family:var(--serif);font-size:1.05rem;font-weight:700}
+.listing-row .body{flex:1 1 auto;min-width:0}
+.listing-row h3{font-size:1.03rem;margin-bottom:.2rem}
+.listing-row p{color:var(--muted);font-size:.9rem;margin:0 0 .5rem}
+.row-actions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.mini{display:inline-flex;align-items:center;gap:.35rem;padding:.3rem .7rem;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--muted);font-size:.82rem;cursor:pointer;font-family:inherit;transition:.2s}
+.mini:hover{border-color:var(--brand-light);color:var(--brand-dark);background:#f2fafc}
+.mini.on{background:var(--accent-soft);border-color:#f5c08a;color:#8a4a05}
+.mini.liked{background:#e6f7ef;border-color:#8fd9b4;color:#12734b}
+
+/* ---------- Feature / split ---------- */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.split img{border-radius:16px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;position:relative;padding-left:3.4rem;margin-bottom:1.3rem}
+.steps li::before{content:counter(s);position:absolute;left:0;top:.1rem;width:2.3rem;height:2.3rem;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.95rem}
+.steps h3{font-size:1.03rem;margin-bottom:.2rem}
+.steps p{color:var(--muted);font-size:.93rem;margin:0}
+
+/* ---------- Editorial ---------- */
+.editorial{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.article-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s}
+.article-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.article-card img{aspect-ratio:16/9;object-fit:cover}
+.article-card .txt{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1}
+.article-card .txt h3{font-size:1.1rem}
+.article-card .txt p{color:var(--muted);font-size:.93rem}
+.article-card .txt .when{font-size:.8rem;color:#88a0ab;margin-top:auto;padding-top:.6rem}
+
+/* ---------- FAQ ---------- */
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item:last-child{border-bottom:none}
+.faq-q{width:100%;text-align:left;background:none;border:none;font-family:inherit;font-size:1rem;font-weight:600;color:var(--ink);padding:1.05rem 1.2rem;display:flex;justify-content:space-between;gap:1rem;cursor:pointer;transition:background .2s}
+.faq-q:hover{background:#f4fafc}
+.faq-q .sign{flex:0 0 auto;color:var(--brand);font-weight:700;transition:transform .25s}
+.faq-item.open .faq-q{color:var(--brand-dark);background:#f1f9fc}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem}
+.faq-a p{padding:.2rem 0 1rem;color:var(--muted);font-size:.95rem;margin:0}
+.faq-item.open .faq-a{max-height:420px}
+
+/* ---------- Contact ---------- */
+.contact-card{background:linear-gradient(140deg,var(--brand-dark),var(--brand));color:#fff;border-radius:18px;padding:2.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center}
+.contact-card h2{color:#fff}
+.contact-card p{color:rgba(255,255,255,.88)}
+.contact-list{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.contact-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.95rem;color:rgba(255,255,255,.94)}
+.contact-list span.ic{color:#ffc679;font-weight:700}
+.contact-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#0c2a34;color:#b9cfd7;padding:3rem 0 1.6rem;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#b9cfd7;display:block;padding:.2rem 0}
+.site-footer a:hover{color:#ffc679}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#7f9aa4;font-size:.85rem}
+
+/* ---------- Toast & Dialog & Top ---------- */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,26px);background:#0c2a34;color:#fff;padding:.75rem 1.3rem;border-radius:11px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 10px 26px rgba(0,0,0,.28)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-dark);font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.modal{position:fixed;inset:0;background:rgba(8,32,42,.55);display:grid;place-items:center;padding:1.2rem;opacity:0;pointer-events:none;transition:.25s;z-index:90}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-panel{background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.8rem;box-shadow:0 24px 60px rgba(0,0,0,.3);transform:translateY(14px);transition:.25s;max-height:86vh;overflow:auto}
+.modal.show .modal-panel{transform:translateY(0)}
+.modal-panel h3{font-family:var(--serif);font-size:1.25rem}
+.modal-panel p{color:var(--muted);font-size:.94rem}
+.modal-close{position:absolute;top:1rem;right:1rem;border:none;background:#eef6f9;color:var(--brand-dark);width:36px;height:36px;border-radius:50%;font-size:1.1rem;cursor:pointer}
+.modal-wrap{position:relative}
+.field{display:block;margin-bottom:.9rem}
+.field span{display:block;font-size:.85rem;color:var(--muted);margin-bottom:.3rem}
+.field input,.field textarea,.field select{width:100%;padding:.7rem .85rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.95rem;color:var(--ink);background:#fbfdfe}
+.field textarea{min-height:96px;resize:vertical}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--brand-light);outline:none;box-shadow:0 0 0 3px rgba(34,167,199,.16)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.2rem 1.1rem 3rem}
+  .hero-figure{order:-1}
+  .cols-4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0;padding:.5rem .9rem 1rem;display:none;box-shadow:0 16px 30px rgba(12,42,52,.14)}
+  .main-nav.open{display:flex}
+  .main-nav a{padding:.75rem .8rem;border-radius:8px}
+  .split{grid-template-columns:1fr}
+  .contact-card{grid-template-columns:1fr}
+  .editorial{grid-template-columns:1fr}
+  .cols-3{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  body{font-size:.97rem}
+  section{padding:2.4rem 0}
+  .cols-3,.cols-4,.cols-2,.footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .hero-stats b{font-size:1.25rem}
+  .listing-row{flex-direction:row;padding:1rem}
+  .contact-card{padding:1.5rem}
+  .search-box .btn{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"黄页882b",
+      "url":"https://www.huangye882b.example/",
+      "description":"黄页882b是企业与本地商家目录收录平台，提供黄页882b公司信息查询、商户黄页分类检索与品牌联系方式展示服务。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.huangye882b.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"黄页882b",
+      "url":"https://www.huangye882b.example/",
+      "logo":"https://www.huangye882b.example/logo.png",
+      "description":"黄页882b本地商家目录与企业黄页收录平台",
+      "contactPoint":{
+        "@type":"ContactPoint",
+        "contactType":"客户服务",
+        "telephone":"+86-400-882-8820",
+        "availableLanguage":"zh-CN"
+      }
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<a class="sr-only" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="黄页882b 首页">
+      <span class="logo-mark" aria-hidden="true">882</span>
+      <span>黄页882b</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="is-active">首页</a>
+      <a href="#categories">黄页分类</a>
+      <a href="#directory">商家目录</a>
+      <a href="#guide">收录指引</a>
+      <a href="#news">行业观察</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">本地商家目录 · 企业信息收录</span>
+        <h1>黄页882b，让<em>每一家有据可查</em>的本地商家被看见</h1>
+        <p class="lead">黄页882b 以地区、行业、商圈为维度整理商户档案，覆盖餐饮、家居、教育、医疗、制造与专业服务等类目。我们把分散的电话、地址、营业时间与品牌介绍汇成可检索、可核验、可随时更新的黄页882b 目录，帮助采购方与消费者在几秒内找到靠谱的本地商家。</p>
+        <form class="search-box" id="heroSearch" role="search" aria-label="黄页882b 站内搜索">
+          <label class="sr-only" for="heroSearchInput">输入商家名称、行业或地区</label>
+          <input id="heroSearchInput" type="search" placeholder="试试搜索：餐饮、家居、医疗、汽修、杭州" autocomplete="off">
+          <button class="btn btn-accent" type="submit">立即查询</button>
+        </form>
+        <p class="search-hint" id="searchHint" aria-live="polite">热门检索：黄页882b 餐饮目录、黄页882b 家居建材、黄页882b 培训机构</p>
+        <div class="hero-stats">
+          <div><b>62,400+</b><span>已收录商户档案</span></div>
+          <div><b>318</b><span>覆盖城市与县区</span></div>
+          <div><b>27</b><span>细分行业分类</span></div>
+          <div><b>24h</b><span>信息核对响应</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=70" alt="黄页882b 商户目录办公场景，工作人员整理本地企业与商家信息档案" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section id="categories" class="alt">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">黄页分类</span>
+        <h2>黄页882b 分类体系：按行业找商户，按地区找伙伴</h2>
+        <p>黄页882b 将商户档案按照主营业务划分为六大板块与二十七个细分类目。分类不是堆叠，而是基于检索习惯反复打磨：先确定行业，再缩小到城市与商圈，最后比对等级、服务范围与联系方式。</p>
+      </div>
+      <div class="grid cols-3">
+        <article class="card">
+          <span class="ico" aria-hidden="true">🍽</span>
+          <h3>餐饮与生活服务</h3>
+          <p>收录酒楼、快餐、简餐、咖啡茶饮、烘焙与外卖厨房，附营业时段、人均消费区间与特色菜品说明，便于黄页882b 查询本地餐饮资源。</p>
+          <div><span class="tag">连锁餐饮</span><span class="tag">咖啡烘焙</span><span class="tag">宴席承办</span></div>
+          <span class="meta">细分类目 6 个 · 档案 18,300 条</span>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">🏠</span>
+          <h3>家居建材与装修</h3>
+          <p>覆盖整装公司、设计工作室、地板门窗、灯具窗帘与软装陈设。黄页882b 为每家公司标注服务半径、工期区间与既往案例数量。</p>
+          <div><span class="tag">整装设计</span><span class="tag">门窗定制</span><span class="tag">软装陈设</span></div>
+          <span class="meta">细分类目 5 个 · 档案 11,700 条</span>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">📚</span>
+          <h3>教育与职业培训</h3>
+          <p>包括语言培训、艺术教培、职业技能、备考辅导与研学机构。黄页882b 强调办学资质、授课形式与校区地址的清晰呈现。</p>
+          <div><span class="tag">语言培训</span><span class="tag">职业技能</span><span class="tag">艺术教培</span></div>
+          <span class="meta">细分类目 4 个 · 档案 8,900 条</span>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">🩺</span>
+          <h3>医疗健康与康复</h3>
+          <p>汇总门诊、口腔、中医理疗、体检与康复器械经销机构。黄页882b 对营业资质与地址信息做定期回访，减少过期信息干扰。</p>
+          <div><span class="tag">口腔门诊</span><span class="tag">中医理疗</span><span class="tag">康复器械</span></div>
+          <span class="meta">细分类目 4 个 · 档案 6,600 条</span>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">⚙️</span>
+          <h3>制造与供应链</h3>
+          <p>面向五金加工、包装印刷、电子装配与物流仓储企业，提供厂区位置、主要设备、起订量与验厂支持等黄页882b 采购关键字段。</p>
+          <div><span class="tag">五金加工</span><span class="tag">包装印刷</span><span class="tag">仓储物流</span></div>
+          <span class="meta">细分类目 4 个 · 档案 9,800 条</span>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">💼</span>
+          <h3>专业与商业服务</h3>
+          <p>会计代账、法律咨询、广告设计、企业拍摄与人力资源外包。黄页882b 以服务类型标签帮助中小企业快速匹配外部伙伴。</p>
+          <div><span class="tag">会计代账</span><span class="tag">品牌设计</span><span class="tag">人力外包</span></div>
+          <span class="meta">细分类目 4 个 · 档案 7,100 条</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Directory with filter -->
+  <section id="directory">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">商家目录</span>
+        <h2>黄页882b 精选商户档案</h2>
+        <p>以下档案来自黄页882b 目录的近期核对结果，包含主营方向、所在城市与联系方式说明。点击类目标签可即时筛选，使用上方搜索框可直接过滤当前列表。</p>
+      </div>
+
+      <div class="chips" id="chipBar" role="group" aria-label="按行业筛选商户">
+        <button class="chip is-on" type="button" data-cat="all">全部类目</button>
+        <button class="chip" type="button" data-cat="餐饮">餐饮</button>
+        <button class="chip" type="button" data-cat="家居">家居</button>
+        <button class="chip" type="button" data-cat="教育">教育</button>
+        <button class="chip" type="button" data-cat="制造">制造</button>
+        <button class="chip" type="button" data-cat="服务">专业服务</button>
+      </div>
+
+      <div class="listing" id="listing">
+        <article class="listing-row" data-cat="餐饮" data-keywords="餐饮 宴席 杭州 酒楼 连锁">
+          <span class="badge" aria-hidden="true">餐</span>
+          <div class="body">
+            <h3>西溪云庐味坊（餐饮）</h3>
+            <p>主营浙式家常菜与团体宴席，可承接 60 人内包间预订；营业时段 10:00–21:30，位于西湖区文二西路商圈。</p>
+            <div class="row-actions">
+              <span class="tag">杭州</span><span class="tag">连锁餐饮</span>
+              <button class="mini like" type="button">👍 点赞 <b>128</b></button>
+              <button class="mini fav" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="listing-row" data-cat="家居" data-keywords="家居 整装 设计 南京 装修">
+          <span class="badge" aria-hidden="true">居</span>
+          <div class="body">
+            <h3>木樨全案设计（家居）</h3>
+            <p>提供从量房、方案、主材到软装落地的整装服务，常见工期 75–110 天；黄页882b 标注其服务半径约 40 公里。</p>
+            <div class="row-actions">
+              <span class="tag">南京</span><span class="tag">整装设计</span>
+              <button class="mini like" type="button">👍 点赞 <b>96</b></button>
+              <button class="mini fav" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="listing-row" data-cat="教育" data-keywords="教育 培训 语言 成都 职业">
+          <span class="badge" aria-hidden="true">教</span>
+          <div class="body">
+            <h3>锦城拾光语言中心（教育）</h3>
+            <p>开设商务英语、日语与教培师训课程，班型含小班与一对一定制；校区分布于武侯区与高新区两处。</p>
+            <div class="row-actions">
+              <span class="tag">成都</span><span class="tag">语言培训</span>
+              <button class="mini like" type="button">👍 点赞 <b>74</b></button>
+              <button class="mini fav" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="listing-row" data-cat="制造" data-keywords="制造 五金 加工 佛山 包装">
+          <span class="badge" aria-hidden="true">造</span>
+          <div class="body">
+            <h3>南海南澍精密五金（制造）</h3>
+            <p>专注小批量精密配件与外壳加工，支持打样与验厂接待；主要设备含 CNC 与冲压线，起订量 300 件。</p>
+            <div class="row-actions">
+              <span class="tag">佛山</span><span class="tag">五金加工</span>
+              <button class="mini like" type="button">👍 点赞 <b>151</b></button>
+              <button class="mini fav" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="listing-row" data-cat="服务" data-keywords="服务 会计 代账 苏州 品牌设计">
+          <span class="badge" aria-hidden="true">服</span>
+          <div class="body">
+            <h3>姑苏明账企业服务（专业服务）</h3>
+            <p>提供代理记账、税务申报与工商变更代理，服务于姑苏与工业园区的中小微企业，月度对账明确。</p>
+            <div class="row-actions">
+              <span class="tag">苏州</span><span class="tag">会计代账</span>
+              <button class="mini like" type="button">👍 点赞 <b>63</b></button>
+              <button class="mini fav" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="listing-row" data-cat="餐饮" data-keywords="餐饮 咖啡 烘焙 厦门 茶饮">
+          <span class="badge" aria-hidden="true">咖</span>
+          <div class="body">
+            <h3>鹭屿慢焙咖啡工坊（餐饮）</h3>
+            <p>以自烘豆与手工烘焙为特色，设堂食区与小型活动空间，可提供企业团建烘焙课程预约。</p>
+            <div class="row-actions">
+              <span class="tag">厦门</span><span class="tag">咖啡烘焙</span>
+              <button class="mini like" type="button">👍 点赞 <b>88</b></button>
+              <button class="mini fav" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="listing-row" data-cat="家居" data-keywords="家居 门窗 定制 郑州 软装">
+          <span class="badge" aria-hidden="true">窗</span>
+          <div class="body">
+            <h3>中原序窗定制（家居）</h3>
+            <p>系统窗与入户门定制，提供上门测量与安装后调试，常见交期 18–30 天，覆盖郑州主城区。</p>
+            <div class="row-actions">
+              <span class="tag">郑州</span><span class="tag">门窗定制</span>
+              <button class="mini like" type="button">👍 点赞 <b>57</b></button>
+              <button class="mini fav" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="listing-row" data-cat="教育" data-keywords="教育 艺术 培训 武汉 少儿">
+          <span class="badge" aria-hidden="true">艺</span>
+          <div class="body">
+            <h3>汉阳青苗艺术教室（教育）</h3>
+            <p>面向少儿的绘画与器乐启蒙课程，设常态班与假期集训，公开课每季度开放一次。</p>
+            <div class="row-actions">
+              <span class="tag">武汉</span><span class="tag">艺术教培</span>
+              <button class="mini like" type="button">👍 点赞 <b>69</b></button>
+              <button class="mini fav" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前筛选下没有匹配的商户档案，请调整类目或搜索关键词后再试。</p>
+    </div>
+  </section>
+
+  <!-- Guide / how收录 works -->
+  <section id="guide" class="alt">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">收录指引</span>
+        <h2>如何把你的企业信息提交到黄页882b</h2>
+        <p>黄页882b 采用「提交—核对—上架—回访」四步流程，既保证目录的信息新鲜度，也让商户用最少材料完成建档。整个过程平均 1–3 个工作日。</p>
+      </div>
+      <div class="split">
+        <div>
+          <ol class="steps">
+            <li>
+              <h3>在线提交基础资料</h3>
+              <p>填写企业名称、主营类目、所在城市、门店或厂区地址与对外联系电话。名称需与营业执照一致，避免后续无法通过黄页882b 的核对环节。</p>
+            </li>
+            <li>
+              <h3>人工核对关键字段</h3>
+              <p>审核人员会通过公开渠道确认地址与营业状态，并标记服务半径、营业时段等描述性字段，确保进入黄页882b 目录的记录准确、可查证。</p>
+            </li>
+            <li>
+              <h3>归档上架与分类标注</h3>
+              <p>核对通过后，档案会进入对应行业与城市索引，同时分配类目标签。用户可通过黄页882b 搜索框或类目筛选直接定位到你的商户页面。</p>
+            </li>
+            <li>
+              <h3>季度回访与信息更新</h3>
+              <p>黄页882b 每季度对存量档案做一次状态回访。若店铺搬迁或电话变更，可在商户后台自助修改，更新结果会即时反映到目录与检索结果。</p>
+            </li>
+          </ol>
+          <div class="contact-actions">
+            <button class="btn btn-primary" type="button" id="openSubmit">提交商户收录申请</button>
+            <button class="btn btn-ghost" type="button" id="copySite" style="background:#eef6f9;color:var(--brand-dark);border-color:var(--line)">复制目录链接</button>
+          </div>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=70" alt="黄页882b 商户资料核对过程，工作人员比对营业执照与地址信息" width="800" height="640" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- News / observation -->
+  <section id="news">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">行业观察</span>
+        <h2>黄页882b 目录观察：本地商业的变化正在发生</h2>
+        <p>从商户档案的更新频次与检索词变化中，可以看到本地商业的几个清晰趋势：高频信息会被持续关注，低频但关键的信息一旦准确就会产生长期价值。</p>
+      </div>
+      <div class="editorial">
+        <article class="article-card">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=70" alt="商业街区商户门头实景，用于说明黄页882b 目录对本地商家的覆盖" width="800" height="450" loading="lazy">
+          <div class="txt">
+            <h3>商圈更新加快，目录的时效价值被放大</h3>
+            <p>今年下半年，多个城市的社区商圈出现一轮门头更换与业态调整，餐饮与生活服务类商户的地址变动频率上升约两成。黄页882b 把「最近核对时间」作为档案的显性字段展示，让检索者一眼判断信息新鲜度。</p>
+            <span class="when">2026 年 11 月 24 日 · 目录观察</span>
+          </div>
+        </article>
+        <article class="article-card">
+          <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=800&q=70" alt="制造企业车间与设备场景，对应黄页882b 供应链类目档案" width="800" height="450" loading="lazy">
+          <div class="txt">
+            <h3>采购端更看重可核验字段，而非单纯联系人</h3>
+            <p>在对黄页882b 制造类目近三个月的检索记录中，「起订量」「设备列表」「是否支持验厂」三个字段的查询占比提升明显。这说明采购方希望目录直接回答「能否合作」，而不仅是提供一个号码。</p>
+            <span class="when">2026 年 11 月 15 日 · 采购视角</span>
+          </div>
+        </article>
+        <article class="article-card">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="小型设计工作室与门店空间，体现黄页882b 家居与专业服务类目" width="800" height="450" loading="lazy">
+          <div class="txt">
+            <h3>小微专业服务商户，正把黄页当作品牌入口</h3>
+            <p>会计代账、品牌设计与企业拍摄类商户，越来越多地把黄页882b 档案视为自己的长期品牌入口：与其反复更换宣传页，不如维护一份信息准确、分类清晰的目录记录，搜索结果中更容易被引用。</p>
+            <span class="when">2026 年 10 月 30 日 · 品牌入口</span>
+          </div>
+        </article>
+        <article class="article-card">
+          <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=70" alt="教育与培训课堂场景，对应黄页882b 教育类目收录范围" width="800" height="450" loading="lazy">
+          <div class="txt">
+            <h3>教培机构的信息透明度，成为家长决策的首因</h3>
+            <p>黄页882b 教育类目回访时发现，校区地址、班型与授课形式三项信息是否完整，直接影响咨询转化。我们鼓励机构把这些内容写在档案摘要里，而不是只留一句笼统的品牌口号。</p>
+            <span class="when">2026 年 10 月 18 日 · 教培观察</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于黄页882b 的常见疑问</h2>
+        <p>以下问题整理自日常咨询中重复出现的内容，涉及收录范围、信息核对、更新方式与使用建议。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">黄页882b 收录哪些类型的商户？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>黄页882b 覆盖餐饮与生活服务、家居建材与装修、教育与职业培训、医疗健康与康复、制造与供应链、专业与商业服务六大板块。只要商户具备真实的经营场所与可核验的基础信息，都可以提交到对应类目的黄页882b 目录中，个体工商户同样欢迎。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">提交收录需要准备哪些材料？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>最核心的三项是企业名称、经营地址与对外联系方式，名称需与营业执照保持一致。若希望档案更完整，可以补充主营服务、营业时段、服务半径或起订量等描述性字段。黄页882b 不会要求商户提交与经营无关的隐私资料。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">档案多久更新一次？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>黄页882b 对存量档案执行季度回访机制，一般在每季度末完成一轮状态确认。若商户发生搬迁、改名或电话变更，也可以在回访前主动提交更新，审核通过后目录与检索结果会同步刷新。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索不到自己的商户该怎么办？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以先用页面顶部的搜索框尝试用简称或城市加行业的方式检索。若仍未找到，说明档案可能尚未提交或信息尚未通过核对。此时通过「提交商户收录申请」重新提交即可，黄页882b 审核人员会核查是否存在重名或地址偏差并给出反馈。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">黄页882b 的信息对使用者是否免费？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>浏览、检索与查看黄页882b 目录中的公开商户信息均不收费。平台与商户的合作方式集中在信息维护与展示规范上，目录内容以准确、可用为第一原则，不使用诱导跳转或强制注册的方式限制查看。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-card">
+        <div>
+          <span class="kicker">联系我们</span>
+          <h2>让黄页882b 帮你把商户信息摆到正确的位置</h2>
+          <p>无论是首次提交收录、修正已有档案，还是希望了解类目标注规则，都可以通过以下方式与我们取得联系。工作日 9:00–18:00 期间提交的咨询，通常在 24 小时内得到回复。</p>
+          <div class="contact-actions">
+            <button class="btn btn-accent" type="button" id="openSubmit2">提交收录申请</button>
+            <button class="btn btn-ghost" type="button" id="copySite2">复制黄页882b 网址</button>
+          </div>
+        </div>
+        <ul class="contact-list">
+          <li><span class="ic">☎</span><span>服务热线：400-882-8820（企业收录与信息核对）</span></li>
+          <li><span class="ic">✉</span><span>邮箱：service@huangye882b.example</span></li>
+          <li><span class="ic">◎</span><span>办公地址：杭州市西湖区文一路 882 号信息港 B 座</span></li>
+          <li><span class="ic">◷</span><span>受理时间：周一至周五 9:00–18:00，节假日顺延</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>黄页882b</h3>
+        <p>黄页882b 是面向本地商户与企业信息的目录收录平台，以准确、可核验、可持续更新为核心原则，帮助使用者在黄页882b 查询中快速找到合适的本地商家。</p>
+      </div>
+      <div>
+        <h3>目录板块</h3>
+        <a href="#categories">黄页分类</a>
+        <a href="#directory">商家目录</a>
+        <a href="#guide">收录指引</a>
+        <a href="#news">行业观察</a>
+      </div>
+      <div>
+        <h3>帮助支持</h3>
+        <a href="#faq">常见问题</a>
+        <a href="#contact">联系我们</a>
+        <a href="#directory">商家筛选</a>
+        <a href="#top">返回顶部</a>
+      </div>
+      <div>
+        <h3>热门检索</h3>
+        <a href="#directory">黄页882b 餐饮目录</a>
+        <a href="#directory">黄页882b 家居建材</a>
+        <a href="#directory">黄页882b 培训机构</a>
+        <a href="#directory">黄页882b 制造企业</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 黄页882b · 本地商家目录与信息收录平台</span>
+      <span>信息核对时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-panel modal-wrap">
+    <button class="modal-close" type="button" id="closeSubmit" aria-label="关闭弹窗">✕</button>
+    <h3 id="submitTitle">提交黄页882b 收录申请</h3>
+    <p>填写以下基础信息后，审核人员会在 1–3 个工作日内完成核对并反馈结果。</p>
+    <form id="submitForm" novalidate>
+      <label class="field"><span>企业或商户名称 *</span><input type="text" name="name" required placeholder="请填写与营业执照一致的名称"></label>
+      <label class="field"><span>所属类目 *</span>
+        <select name="cat" required>
+          <option value="">请选择类目</option>
+          <option>餐饮与生活服务</option>
+          <option>家居建材与装修</option>
+          <option>教育与职业培训</option>
+          <option>医疗健康与康复</option>
+          <option>制造与供应链</option>
+          <option>专业与商业服务</option>
+        </select>
+      </label>
+      <label class="field"><span>所在城市 *</span><input type="text" name="city" required placeholder="例如：杭州"></label>
+      <label class="field"><span>经营地址与联系方式 *</span><textarea name="detail" required placeholder="请填写门店或厂区地址、对外联系电话"></textarea></label>
+      <button class="btn btn-primary" type="submit" style="width:100%">提交申请</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* ---------- Active nav on scroll ---------- */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function updateActive(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('is-active', i === idx && i !== 0 ? true : i === idx); });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- Filter + Search ---------- */
+  var rows = Array.prototype.slice.call(document.querySelectorAll('#listing .listing-row'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipBar .chip'));
+  var emptyTip = document.getElementById('emptyTip');
+  var hint = document.getElementById('searchHint');
+  var currentCat = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var visible = 0;
+    rows.forEach(function(row){
+      var catOk = (currentCat === 'all') || (row.getAttribute('data-cat') === currentCat);
+      var text = (row.textContent + ' ' + (row.getAttribute('data-keywords')||'')).toLowerCase();
+      var qOk = !currentQuery || text.indexOf(currentQuery) !== -1;
+      var show = catOk && qOk;
+      row.classList.toggle('is-hidden', !show);
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+    if(currentQuery){
+      hint.textContent = visible > 0
+        ? '找到 ' + visible + ' 条与「' + currentQuery + '」相关的黄页882b 商户档案'
+        : '没有找到与「' + currentQuery + '」匹配的档案，试试其他关键词或类目';
+    }else{
+      hint.textContent = '热门检索：黄页882b 餐饮目录、黄页882b 家居建材、黄页882b 培训机构';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-on'); });
+      chip.classList.add('is-on');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  var searchForm = document.getElementById('heroSearch');
+  var searchInput = document.getElementById('heroSearchInput');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    currentQuery = searchInput.value.trim().toLowerCase();
+    applyFilter();
+    document.getElementById('directory').scrollIntoView({behavior:'smooth', block:'start'});
+    toast(currentQuery ? '已按关键词筛选黄页882b 商户目录' : '请输入要检索的关键词');
+  });
+  searchInput.addEventListener('input', function(){
+    currentQuery = searchInput.value.trim().toLowerCase();
+    applyFilter();
+  });
+
+  /* ---------- Like / Favorite / Copy ---------- */
+  rows.forEach(function(row){
+    var likeBtn = row.querySelector('.like');
+    var favBtn = row.querySelector('.fav');
+    var copyBtn = row.querySelector('.copy');
+
+    likeBtn.addEventListener('click', function(){
+      var b = likeBtn.querySelector('b');
+      var n = parseInt(b.textContent, 10);
+      var liked = likeBtn.classList.toggle('liked');
+      b.textContent = liked ? n + 1 : n - 1;
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      toast(liked ? '已为这条黄页882b 商户档案点赞' : '已取消点赞');
+    });
+
+    favBtn.addEventListener('click', function(){
+      var on = favBtn.classList.toggle('on');
+      favBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      toast(on ? '已收藏该商户，可在后续快速查看' : '已取消收藏');
+    });
+
+    copyBtn.addEventListener('click', function(){
+      var name = row.querySelector('h3').textContent;
+      var link = location.href.split('#')[0] + '#directory';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          toast('已复制「' + name + '」的目录链接');
+        }).catch(function(){
+          toast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        toast('已复制目录链接：' + link);
+      }
+    });
+  });
+
+  /* ---------- Copy site link ---------- */
+  function copySite(){
+    var link = location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){ toast('黄页882b 网址已复制到剪贴板'); })
+      .catch(function(){ toast('已准备好链接：' + link); });
+    }else{
+      toast('已准备好链接：' + link);
+    }
+  }
+  document.getElementById('copySite').addEventListener('click', copySite);
+  document.getElementById('copySite2').addEventListener('click', copySite);
+
+  /* ---------- FAQ ---------- */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('#faqList .faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- Submit modal ---------- */
+  var submitModal = document.getElementById('submitModal');
+  var closeSubmit = document.getElementById('closeSubmit');
+  var submitForm = document.getElementById('submitForm');
+
+  function openModal(){
+    submitModal.classList.add('show');
+    var first = submitModal.querySelector('input');
+    if(first) first.focus();
+  }
+  function closeModal(){
+    submitModal.classList.remove('show');
+  }
+  document.getElementById('openSubmit').addEventListener('click', openModal);
+  document.getElementById('openSubmit2').addEventListener('click', openModal);
+  closeSubmit.addEventListener('click', closeModal);
+  submitModal.addEventListener('click', function(e){
+    if(e.target === submitModal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && submitModal.classList.contains('show')) closeModal();
+  });
+
+  submitForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = submitForm.elements['name'].value.trim();
+    var cat = submitForm.elements['cat'].value;
+    var city = submitForm.elements['city'].value.trim();
+    var detail = submitForm.elements['detail'].value.trim();
+    if(!name || !cat || !city || !detail){
+      toast('请完整填写必填项后再提交');
+      return;
+    }
+    closeModal();
+    submitForm.reset();
+    toast('申请已提交，黄页882b 审核人员将在 1–3 个工作日内反馈');
+  });
+
+})();
+</script>
+</body>
+</html>
